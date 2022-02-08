@@ -46,6 +46,9 @@
     <modules>
         <module>spring-boot/todo</module>
         <module>spring-framework</module>
+        <module>spring-boot-with-admin/admin</module>
+        <module>spring-boot-with-admin/registry</module>
+        <module>spring-boot-with-admin/notification</module>
     </modules>
 
 </project>

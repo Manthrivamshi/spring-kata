@@ -36,5 +36,3 @@ spring:
       on-profile: production
 todo:
   title: Todo Application
-
----
